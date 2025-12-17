@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  /* Critical: These names must match the 'variable' prop in layout.tsx */
+  --font-mono: var(--font-intel-mono); 
+  --font-sans: var(--font-open-sans);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-sidebar: var(--sidebar);
+  --color-card: var(--card-bg);
+  --color-border: var(--border);
+  --color-link: var(--link-color);
+}
+
+@layer base {
+  :root {
+    --background: #eee;
+    --foreground: #333;
+    --sidebar: #f0f4ff;
+    --card-bg: #e5e5e5;
+    --border: #222;
+    --link-color: #0077cc;
+  }
+
+  .dark {
+    --background: #333;
+    --foreground: #ddd;
+    --sidebar: #222;
+    --card-bg: #3e3e3e;
+    --border: #999;
+    --link-color: #6dc2ff;
+  }
+}
+
+body {
+  /* pb-20 adds space at bottom for the fixed footer */
+  @apply bg-sidebar text-foreground font-sans transition-colors duration-300 pb-20; 
+}

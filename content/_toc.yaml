@@ -1,6 +1,7 @@
 research:
   type: gallery
   title: Research
+  description: Although my research has touched upon topics spanning computational science and machine learning, my interests all share the theme of **exploiting existing and designing novel structures to understand complex systems**. Be it the latent space of a generative model, the behavior of a large language model, the dynamics of a robot arm, or the structure of a lipid bilayer...
   # cover: https://images.unsplash.com/flagged/photo-1579268351234-073f85929562?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80
   cover: https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80
   posts:
@@ -31,9 +32,10 @@ research:
     spares:
       order: 1
 
-code:
+projects:
   type: gallery
-  title: Code
+  title: Projects
+  description: Here's a list of coding and AI projects which may be of interest to you. While some of these are still actively in development, they are all usable in their current state and of course any feedback is very welcome!
   # cover: https://plus.unsplash.com/premium_photo-1691960547143-81829ebfe562?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxlZGl0b3JpYWwtZmVlZHwxNHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=90
   # cover: https://images.unsplash.com/photo-1605106901227-991bd663255c?ixlib=rb-1.2.1&q=85&fm=jpg&crop=entropy&cs=srgb&w=1440
   # cover: https://images.unsplash.com/photo-1605106901227-991bd663255c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80
@@ -67,6 +69,7 @@ code:
 games:
   type: gallery
   title: Games
+  description: I enjoy playing and designing all sorts of games, and naturally, over the years, some of the variants and game ideas have turned into full-fledged games. Here are some of the games I've developed, roughly in the order of quality.
   # cover: https://images.unsplash.com/photo-1611891487122-207579d67d98?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80
   # cover: https://images.unsplash.com/photo-1622737133809-d95047b9e673?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80
   cover: https://images.unsplash.com/photo-1560279781-289c6a25cbe9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80
@@ -93,6 +96,7 @@ games:
 essays:
   type: gallery
   title: Essays
+  description: This is a collection of very loosely structured essays covering topics that I write for fun. They span a variety of topics, including science, history, philosophy, and beyond. I hope you enjoy them.
   # cover: https://images.unsplash.com/photo-1542188422-1d5db412ecc3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80
   # cover: https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80
   # cover: https://images.unsplash.com/photo-1528722828814-77b9b83aafb2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80
