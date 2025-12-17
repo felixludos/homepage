@@ -1,8 +1,7 @@
 @import "tailwindcss";
 
 @theme {
-  /* Critical: These names must match the 'variable' prop in layout.tsx */
-  --font-mono: var(--font-intel-mono); 
+  --font-mono: "IntelOneMono", monospace; /* Direct reference instead of var */
   --font-sans: var(--font-open-sans);
 
   --color-background: var(--background);
@@ -34,6 +33,6 @@
 }
 
 body {
-  /* pb-20 adds space at bottom for the fixed footer */
-  @apply bg-sidebar text-foreground font-sans transition-colors duration-300 pb-20; 
+  /* pb-12 (3rem/48px) matches the footer height exactly */
+  @apply bg-sidebar text-foreground font-sans transition-colors duration-300 pb-12; 
 }

@@ -4,7 +4,6 @@ import { useEffect, useState } from 'react';
 import ReactMarkdown from 'react-markdown';
 import remarkMath from 'remark-math';
 import rehypeKatex from 'rehype-katex';
-// Allows html in markdown (like your <img align="right"> tags)
 import rehypeRaw from 'rehype-raw'; 
 
 const GREETINGS = [
@@ -15,7 +14,6 @@ const GREETINGS = [
 ];
 
 export default function HomeMarkdown({ content }: { content: string }) {
-    // Default to "Hello" during server rendering to prevent hydration mismatch
     const [greeting, setGreeting] = useState('Hello');
     const [mounted, setMounted] = useState(false);
 
@@ -25,22 +23,25 @@ export default function HomeMarkdown({ content }: { content: string }) {
         setGreeting(random);
     }, []);
 
-    // Only swap the text if mounted on the client
     const finalContent = mounted 
         ? content.replace(/\{greeting\}/g, greeting)
         : content.replace(/\{greeting\}/g, 'Hello');
 
     return (
-        <div className="prose dark:prose-invert prose-img:rounded-lg max-w-none">
-            <ReactMarkdown
-                remarkPlugins={[remarkMath]}
-                rehypePlugins={[rehypeKatex, rehypeRaw]} // rehypeRaw allows your HTML <img> tags
-                components={{
-                    // Optional: Custom styling for specific elements if needed
-                }}
-            >
-                {finalContent}
-            </ReactMarkdown>
+        <div className="px-6 sm:px-10 py-6 max-w-[720px] mx-auto">
+            <div className="prose dark:prose-invert max-w-none 
+                prose-h1:text-5xl prose-h1:font-mono prose-h1:font-bold prose-h1:mb-8 prose-h1:text-foreground
+                prose-p:text-lg prose-p:font-sans prose-p:leading-relaxed prose-p:text-foreground/90
+                prose-a:text-link prose-a:no-underline hover:prose-a:underline
+                prose-img:my-6 prose-img:rounded-lg">
+                
+                <ReactMarkdown
+                    remarkPlugins={[remarkMath]}
+                    rehypePlugins={[rehypeKatex, rehypeRaw]}
+                >
+                    {finalContent}
+                </ReactMarkdown>
+            </div>
         </div>
     );
 }

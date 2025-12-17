@@ -21,7 +21,8 @@ const intelMono = localFont({
     { path: '../fonts/IntelOneMono-Medium.ttf', weight: '500', style: 'normal' },
     { path: '../fonts/IntelOneMono-MediumItalic.ttf', weight: '500', style: 'italic' },
   ],
-  variable: '--font-intel-mono'
+  variable: '--font-intel-mono',
+  display: 'swap',
 });
 
 export const metadata: Metadata = {
