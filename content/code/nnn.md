@@ -1,26 +1,20 @@
 ---
-title: Babel Briefings Demo
-date: 2020-08-09
-repo: felixludos/nnn
-cover: https://images.unsplash.com/photo-1602303885393-4be251de62c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80
-thumbnail: https://images.unsplash.com/photo-1602303885393-4be251de62c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=480&q=80
+title: No Nonsense News
+date: 2025-12-01
+# repo: felixludos/nnn
+url: https://no-nonsense.news/
+cover: https://images.unsplash.com/photo-1762278805645-cdcbd21c0e7f?q=80&w=3132&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+thumbnail: https://images.unsplash.com/photo-1762278805645-cdcbd21c0e7f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=480&q=80
 emoji: 📰
-description: Scripts for scraping and translating world news using the News API
-level: archived
+description: Daily AI-based news briefings fully automated on AWS
+level: published
+status: Website + Podcast
 ---
 
-> See the final product: [Babel Briefings Demo](https://www.notion.so/felixludos/a3f6eb244397478a9c9ac1d8c7b1babb?v=8948c08d08d44b39be52ec513618016a)
+> Check out website for [today's briefing](https://no-nonsense.news/) of the top news stories and listen to the podcast version on [Spotify](https://open.spotify.com/show/56ThF4AbXwZwK2LzNdMEX5?si=0b22a04671e44c91), or [Apple Podcasts](https://podcasts.apple.com/us/podcast/no-nonsense-news/id1857558659).
 
-Never before have we had access to so much information from all over the world. However, from a pessimistic perspective, this also means that we are bombarded with misleading or false information more than ever. This project serves not to filter information but to present and organize as much information as possible in a reasonably digestible manner without any additional editorializing, monetizing, or other distortions.
+No Nonsense News is a fully-automated media analysis platform that distils thousands of global headlines from around the world into a daily analytical podcast and website briefing. The core hypothesis is that cutting edge AI models can analyze hundreds of RSS news feeds across different countries and languages to identify the most relevant stories as well as presenting these as a digestible text and audio format. However, rather than simply summarizing "what happened", the focus is on comparing "how it is reported" across different regions to get a more holistic view of global events.
 
-To that end, I present **Babel Briefings Demo**, a simple set of python scripts to (1) scrape news headlines from all over the world using [News API](https://newsapi.org/), (2) translate them with the [Helsinki-NLP](https://blogs.helsinki.fi/language-technology/) [Marian](https://marian-nmt.github.io/) machine translation models (using [HuggingFace](https://huggingface.co/)), and then (3) display them on a [Notion](https://www.notion.so/) page.
+Using a custom built AWS pipeline and the Gemini API, the system collects and analyzes thousands of headlines daily and fully automatically produces a multi-speaker podcast episode complete with transcripts, cover art, RSS feed, and accompanying website with the full stories. The end result is a high-quality daily briefing that provides listeners with a multi-perspective understanding of global events without any sensationalism or bias.
 
-1. Scraping - [News API](https://newsapi.org/) enables users to download headline news articles from 56 countries all over the world for free. Each entry contains exactly the right information to be displayed to get a good idea of what the article is about (title, description, image) and a link to the full article. Additionally, articles can be grouped into seven different categories according to the subject matter: general, business, science, technology, health, entertainment, and sports.
-2. Formatting/Translating - Since these articles are from around the world, most are probably in a language foreign to you. In this step, all articles are translated into English (or any language, depending on what's available) using pre-trained machine translation models provided by [Helsinki-NLP](https://blogs.helsinki.fi/language-technology/) through the [HuggingFace](https://huggingface.co/) package.
-3. Presenting - While in principle any frontend can be used to present the translated articles, I chose to use [Notion](https://www.notion.so/) which is very convenient for displaying collections of entries in a pleasing way, and there is a comfortable [unofficial API](https://github.com/jamalex/notion-py) available to interface with Notion through python. While Notion does limit the design considerably (compared to using HTML/css/js and building a website from scratch), it also comes with some very useful, very powerful features such as sorting, filtering, and searching through the displayed entries.
-
-Scraping all top headline articles for all countries and all categories, requires about 350 requests to the News API, and takes less than ten minutes and collects around 1700-2000 articles. Thanks to parallelism, formatting and translating the articles is significantly faster and takes around two minutes. Finally, presenting the articles on Notion is somewhat problematic because with parallelism it can be done in less than five minutes, however all the necessary requests sent to the Notion server overload it. As a result, the number of workers must be decreased. In practice, a full update takes around 15-20 minutes, however the last step may require a few tries to coax the Notion servers into accepting all requests and to display all the articles.
-
-Nevertheless, I reckon this performance is sufficient for a common use case to be: you run the script while making breakfast, and then by the time you are back at your computer, over a thousand headlines from all over the world are there to greet you. (Perhaps more important use case focuses more on the scraping and formatting steps to provide a dataset of headlines from all over the world for various NLP settings and analysis).
-
-All the code for the project is on github, and I wholeheartedly welcome feedback!
+As we continue to develop the platform, we aim to expand coverage to more regions, improve the depth of analysis, and explore additional formats such as video briefings. The ultimate goal is to create a more transparent and comprehensive media landscape that empowers individuals to rapidly and effectively stay informed about the world around them.
