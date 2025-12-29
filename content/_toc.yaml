@@ -32,9 +32,9 @@ research:
     spares:
       order: 1
 
-projects:
+code:
   type: gallery
-  title: Projects
+  title: Code
   description: Here's a list of coding and AI projects which may be of interest to you. While some of these are still actively in development, they are all usable in their current state and of course any feedback is very welcome!
   # cover: https://plus.unsplash.com/premium_photo-1691960547143-81829ebfe562?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxlZGl0b3JpYWwtZmVlZHwxNHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=90
   # cover: https://images.unsplash.com/photo-1605106901227-991bd663255c?ixlib=rb-1.2.1&q=85&fm=jpg&crop=entropy&cs=srgb&w=1440

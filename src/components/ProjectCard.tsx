@@ -18,45 +18,45 @@ export default function ProjectCard({ project, gallery }: { project: ProjectMeta
 
   return (
     <>
-      {/* Card Container */}
-      <div className="relative group flex flex-row h-32 border border-border bg-card rounded-lg overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-lg">
+      {/* Taller Card (h-40) */}
+      <div className="relative group flex flex-row h-40 border border-border bg-card rounded-lg overflow-hidden transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-lg">
           
-          {/* Left: Content (Takes up 66%) */}
-          <div className="flex-[2] p-3 flex flex-col relative">
+          {/* Left: Content - Flex column with justify-between to fill space */}
+          <div className="flex-[2] p-4 flex flex-col justify-between relative">
               
               {/* Header: Title */}
-              <div className="flex items-center gap-2 mb-1">
-                  {project.emoji && <span className="text-xl shrink-0">{project.emoji}</span>}
+              <div className="flex items-start gap-3">
+                  {project.emoji && <span className="text-2xl mt-1 shrink-0">{project.emoji}</span>}
                   
                   {/* The Main Link (Stretches to fill card) */}
                   <Link 
                     href={`/${gallery}/${project.slug}`} 
-                    className="text-lg font-bold font-mono leading-tight group-hover:text-link transition-colors line-clamp-1 before:absolute before:inset-0 before:z-0"
+                    className="text-xl sm:text-2xl font-bold font-mono leading-tight group-hover:text-link transition-colors line-clamp-2 before:absolute before:inset-0 before:z-0"
                   >
                     {project.title}
                   </Link>
               </div>
               
-              {/* Description (Sans font, tighter leading) */}
-              <p className="text-xs sm:text-sm text-foreground/80 font-sans leading-snug line-clamp-3 pointer-events-none mb-auto">
+              {/* Description (Larger text, sans-serif) */}
+              <p className="text-sm sm:text-base text-foreground/80 font-sans leading-snug line-clamp-2 pointer-events-none">
                   {project.description}
               </p>
 
-              {/* Footer: Links & Date (Z-index 10 to float above card link) */}
-              <div className="flex justify-between items-end relative z-10 pt-1">
-                  <div className="flex gap-3 text-base">
+              {/* Footer: Links & Date (Larger icons) */}
+              <div className="flex justify-between items-end relative z-10">
+                  <div className="flex gap-4 text-xl sm:text-2xl">
                       {project.url && <a href={project.url} target="_blank" className="hover:text-link hover:scale-110 transition-transform"><FaGlobe /></a>}
                       {project.repo && <a href={`https://github.com/${project.repo}`} target="_blank" className="hover:text-link hover:scale-110 transition-transform"><FaGithub /></a>}
                       {project.arxiv && <a href={`https://arxiv.org/abs/${project.arxiv}`} target="_blank" className="hover:text-link hover:scale-110 transition-transform"><FaBookOpen /></a>}
                   </div>
                   
-                  <span className="text-[10px] font-mono opacity-60 uppercase tracking-wide pointer-events-none">
+                  <span className="text-xs sm:text-sm font-mono opacity-60 uppercase tracking-wide pointer-events-none">
                       {project.date ? new Date(project.date).toLocaleDateString('en-GB', { month: 'short', year: 'numeric' }) : ''}
                   </span>
               </div>
           </div>
 
-          {/* Right: Cover Image (Takes up 33% - Larger now) */}
+          {/* Right: Cover Image (33% width) */}
           <div 
               className="flex-1 relative cursor-zoom-in border-l border-border z-10 h-full"
               onClick={handleImageClick}
@@ -66,7 +66,7 @@ export default function ProjectCard({ project, gallery }: { project: ProjectMeta
                   alt={project.title} 
                   fill 
                   className="object-cover transition-opacity duration-300 group-hover:opacity-90"
-                  sizes="(max-width: 640px) 33vw, 200px"
+                  sizes="(max-width: 640px) 33vw, 240px"
               />
           </div>
       </div>
