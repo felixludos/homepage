@@ -14,3 +14,9 @@ node_modules/
 .env
 next-env.d.ts
 .next/
+out/
+coverage/
+playwright-report/
+test-results/
+*.tsbuildinfo
+legacy-site.zip

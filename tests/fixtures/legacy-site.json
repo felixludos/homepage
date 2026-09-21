@@ -1,0 +1,849 @@
+{
+  "revision": "8813ebc",
+  "routes": [
+    "/",
+    "/research/",
+    "/research/recoreact/",
+    "/research/cats/",
+    "/research/icon/",
+    "/research/calm/",
+    "/research/babel/",
+    "/research/cladder/",
+    "/research/latent_responses/",
+    "/research/sae/",
+    "/research/motionnets/",
+    "/research/se3posenets/",
+    "/research/spares/",
+    "/code/",
+    "/code/nnn/",
+    "/code/omnifig/",
+    "/code/omniply/",
+    "/code/omnicite/",
+    "/code/homepage/",
+    "/code/mpi_cluster/",
+    "/code/qc_intro/",
+    "/code/omnibelt/",
+    "/code/omnilearn/",
+    "/code/digi_diplo/",
+    "/code/ludos/",
+    "/games/",
+    "/games/aristocracy/",
+    "/games/jaccuse/",
+    "/games/alhonneur/",
+    "/games/polymer/",
+    "/games/mystic/",
+    "/games/unwise/",
+    "/games/dvx/",
+    "/essays/",
+    "/essays/aeiou/",
+    "/essays/pragmatism/",
+    "/essays/apocalypse/",
+    "/essays/agency/",
+    "/essays/debates/",
+    "/essays/fake_news/"
+  ],
+  "aliases": {
+    "#": "/",
+    "#home": "/",
+    "#research": "/research/",
+    "#research-recoreact": "/research/recoreact/",
+    "#research-cats": "/research/cats/",
+    "#research-icon": "/research/icon/",
+    "#research-calm": "/research/calm/",
+    "#research-babel": "/research/babel/",
+    "#research-cladder": "/research/cladder/",
+    "#research-latent_responses": "/research/latent_responses/",
+    "#research-sae": "/research/sae/",
+    "#research-motionnets": "/research/motionnets/",
+    "#research-se3posenets": "/research/se3posenets/",
+    "#research-spares": "/research/spares/",
+    "#code": "/code/",
+    "#code-nnn": "/code/nnn/",
+    "#code-omnifig": "/code/omnifig/",
+    "#code-omniply": "/code/omniply/",
+    "#code-omnicite": "/code/omnicite/",
+    "#code-homepage": "/code/homepage/",
+    "#code-mpi_cluster": "/code/mpi_cluster/",
+    "#code-qc_intro": "/code/qc_intro/",
+    "#code-omnibelt": "/code/omnibelt/",
+    "#code-omnilearn": "/code/omnilearn/",
+    "#code-digi_diplo": "/code/digi_diplo/",
+    "#code-ludos": "/code/ludos/",
+    "#games": "/games/",
+    "#games-aristocracy": "/games/aristocracy/",
+    "#games-jaccuse": "/games/jaccuse/",
+    "#games-alhonneur": "/games/alhonneur/",
+    "#games-polymer": "/games/polymer/",
+    "#games-mystic": "/games/mystic/",
+    "#games-unwise": "/games/unwise/",
+    "#games-dvx": "/games/dvx/",
+    "#essays": "/essays/",
+    "#essays-aeiou": "/essays/aeiou/",
+    "#essays-pragmatism": "/essays/pragmatism/",
+    "#essays-apocalypse": "/essays/apocalypse/",
+    "#essays-agency": "/essays/agency/",
+    "#essays-debates": "/essays/debates/",
+    "#essays-fake_news": "/essays/fake_news/"
+  },
+  "galleries": {
+    "research": [
+      {
+        "slug": "recoreact",
+        "order": 13
+      },
+      {
+        "slug": "cats",
+        "order": 12
+      },
+      {
+        "slug": "icon",
+        "order": 11
+      },
+      {
+        "slug": "calm",
+        "order": 10
+      },
+      {
+        "slug": "babel",
+        "order": 8
+      },
+      {
+        "slug": "cladder",
+        "order": 7
+      },
+      {
+        "slug": "latent_responses",
+        "order": 6
+      },
+      {
+        "slug": "sae",
+        "order": 5
+      },
+      {
+        "slug": "motionnets",
+        "order": 3
+      },
+      {
+        "slug": "se3posenets",
+        "order": 2
+      },
+      {
+        "slug": "spares",
+        "order": 1
+      }
+    ],
+    "code": [
+      {
+        "slug": "nnn",
+        "order": 11
+      },
+      {
+        "slug": "omnifig",
+        "order": 10
+      },
+      {
+        "slug": "omniply",
+        "order": 9
+      },
+      {
+        "slug": "omnicite",
+        "order": 8
+      },
+      {
+        "slug": "homepage",
+        "order": 7
+      },
+      {
+        "slug": "mpi_cluster",
+        "order": 6
+      },
+      {
+        "slug": "qc_intro",
+        "order": 5
+      },
+      {
+        "slug": "omnibelt",
+        "order": 4
+      },
+      {
+        "slug": "omnilearn",
+        "order": 3
+      },
+      {
+        "slug": "digi_diplo",
+        "order": 2
+      },
+      {
+        "slug": "ludos",
+        "order": 1
+      }
+    ],
+    "games": [
+      {
+        "slug": "aristocracy",
+        "order": 8
+      },
+      {
+        "slug": "jaccuse",
+        "order": 7
+      },
+      {
+        "slug": "alhonneur",
+        "order": 6
+      },
+      {
+        "slug": "polymer",
+        "order": 5
+      },
+      {
+        "slug": "mystic",
+        "order": 4
+      },
+      {
+        "slug": "unwise",
+        "order": 3
+      },
+      {
+        "slug": "dvx",
+        "order": 2
+      }
+    ],
+    "essays": [
+      {
+        "slug": "aeiou",
+        "order": 6
+      },
+      {
+        "slug": "pragmatism",
+        "order": 5
+      },
+      {
+        "slug": "apocalypse",
+        "order": 4
+      },
+      {
+        "slug": "agency",
+        "order": 3
+      },
+      {
+        "slug": "debates",
+        "order": 2
+      },
+      {
+        "slug": "fake_news",
+        "order": 1
+      }
+    ]
+  },
+  "posts": {
+    "research/recoreact": {
+      "file": "content/research/recoreact.md",
+      "metadata": {
+        "title": "Do as I say, not as I do",
+        "date": "2025-09-11",
+        "cover": "https://images.unsplash.com/photo-1728318611239-664f04b21635?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80",
+        "thumbnail": "https://images.unsplash.com/photo-1728318611239-664f04b21635?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=480&q=80",
+        "emoji": "💬",
+        "# emoji": "🗯",
+        "description": "A user study on LLM steerability for better RecSys",
+        "level": "review",
+        "# status": "EMNLP 2025"
+      },
+      "sourceHash": "84284919e9c4d5aa2e7ae469495485849cde21e108be1274df7a69a762ed030d",
+      "bodyHash": "241c463bd1445530f5294c37c9d4cb121ca18f0dd33e24a661f7aef59f00f482",
+      "lastEdited": "2025-09-14"
+    },
+    "research/cats": {
+      "file": "content/research/cats.md",
+      "metadata": {
+        "title": "Fight monsters with CATs",
+        "date": "2025-05-22",
+        "arxiv": "2502.05085",
+        "cover": "https://images.unsplash.com/photo-1500259571355-332da5cb07aa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80",
+        "thumbnail": "https://images.unsplash.com/photo-1500259571355-332da5cb07aa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=480&q=80",
+        "# cover": "https://images.unsplash.com/photo-1663814320358-3c074ab67c9c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80",
+        "emoji": "🐉",
+        "description": "Systematically addressing the issues in reasoning benchmarks for language models using causality",
+        "level": "preview"
+      },
+      "sourceHash": "3ffb4aaedc7d824a19acd9c831806c01547abcad00a318a6c83298bbd5097858",
+      "bodyHash": "76048a14260882c961a3ea3c9c4aa0d8f15fe8b767605c505ce0d689d0afba15",
+      "lastEdited": "2025-10-02"
+    },
+    "research/icon": {
+      "file": "content/research/icon.md",
+      "metadata": {
+        "title": "Alignment by Consistency",
+        "date": "2025-01-30",
+        "# cover": "https://images.unsplash.com/photo-1693069050121-835c07962a17?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80",
+        "# thumbnail": "https://images.unsplash.com/photo-1693069050121-835c07962a17?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=480&q=80",
+        "cover": "https://images.unsplash.com/photo-1602640574426-a04ba466e300?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80",
+        "thumbnail": "https://images.unsplash.com/photo-1602640574426-a04ba466e300?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=480&q=80",
+        "url": "https://openreview.net/forum?id=eimAJqoIWt&noteId=eimAJqoIWt",
+        "# emoji": "🕺",
+        "emoji": "🎤",
+        "description": "Multimodal representations with minimal supervision",
+        "level": "published",
+        "status": "ICLR 2025 Workshop"
+      },
+      "sourceHash": "6c87ece72f5049ac1e8742f147891accaa639f0741216d6fd3970327514e5a21",
+      "bodyHash": "3b750df6135a9fcc4357f1ec3e341e562f6839e09b767b9924f5dc1f27e74c43",
+      "lastEdited": "2025-05-21"
+    },
+    "research/calm": {
+      "file": "content/research/calm.md",
+      "metadata": {
+        "title": "Workshop: Causality and Large Models",
+        "date": "2024-12-14",
+        "url": "https://calm-workshop-2024.github.io/",
+        "cover": "https://plus.unsplash.com/premium_photo-1670029017881-c4e73ec0827c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80",
+        "thumbnail": "https://plus.unsplash.com/premium_photo-1670029017881-c4e73ec0827c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=480&q=80",
+        "emoji": "💖",
+        "description": "I organized a workshop on the many striking synergies between causality and large models",
+        "level": "past",
+        "status": "NeurIPS 2024"
+      },
+      "sourceHash": "216e4754dd09d72198307489484e453960c8ad63b908b770d6c2ccbf7df378ac",
+      "bodyHash": "593e151089eda176aa80b39f606f5cf6099d84dc7db49c795c86871b061f6e9a",
+      "lastEdited": "2025-09-14"
+    },
+    "research/babel": {
+      "file": "content/research/babel.md",
+      "metadata": {
+        "title": "Babel Briefings",
+        "date": "2023-10-30",
+        "repo": "felixludos/babel-briefings",
+        "arxiv": "2403.19352",
+        "url": "https://felixludos.github.io/babel-briefings/",
+        "# url": "https://aclanthology.org/2024.naacl-short.55/",
+        "cover": "https://images.unsplash.com/photo-1693729016213-99dc29e465de?&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80",
+        "thumbnail": "https://images.unsplash.com/photo-1693729016213-99dc29e465de?&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=480&q=80",
+        "emoji": "📣",
+        "description": "A diverse Multilingual News Headlines Dataset",
+        "level": "published",
+        "status": "NAACL 2024"
+      },
+      "sourceHash": "0306a30e7148105f857d82b39e76459a8affdbe326c032854923690e0b47d783",
+      "bodyHash": "26ec3b1c37b295a17f131eff52da978bfd4ac7e3fb5525942c90ea1840f3e7f3",
+      "lastEdited": "2024-07-14"
+    },
+    "research/cladder": {
+      "file": "content/research/cladder.md",
+      "metadata": {
+        "title": "CLadder",
+        "date": "2023-09-21",
+        "repo": "causalNLP/cladder",
+        "arxiv": "2312.04350",
+        "# url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/631bb9434d718ea309af82566347d607-Abstract-Conference.html",
+        "# cover": "https://images.unsplash.com/photo-1518810765707-4f7d5d811ce0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80",
+        "cover": "https://images.unsplash.com/photo-1572814895138-9a1501883636?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80",
+        "thumbnail": "https://images.unsplash.com/photo-1572814895138-9a1501883636?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=480&q=80",
+        "emoji": "🤹",
+        "description": "A benchmark for formal causal reasoning in LLMs",
+        "level": "published",
+        "status": "NeurIPS 2023"
+      },
+      "sourceHash": "9c400c5c567423e58b6631800d6c08f8e102f45da1759038392a2e3b95e9b35b",
+      "bodyHash": "9779b2466eea51651d7eda1717c6a16fade30cce1f4d641c3147287464671f53",
+      "lastEdited": "2024-07-14"
+    },
+    "research/latent_responses": {
+      "file": "content/research/latent_responses.md",
+      "metadata": {
+        "title": "Latent Responses",
+        "date": "2022-10-31",
+        "repo": "felixludos/latent-responses",
+        "arxiv": "2106.16091",
+        "cover": "https://images.unsplash.com/photo-1612521564024-c8e661595f61?ixlib=rb-1.2.1&q=85&fm=jpg&crop=entropy&cs=srgb&w=1440&q=80",
+        "thumbnail": "https://images.unsplash.com/photo-1612521564024-c8e661595f61?ixlib=rb-1.2.1&q=85&fm=jpg&crop=entropy&cs=srgb&w=480&q=80",
+        "emoji": "🧲",
+        "description": "Tools to probe the latent space of autoencoders",
+        "level": "published",
+        "status": "NeurIPS 2022"
+      },
+      "sourceHash": "2177710bed84cf22607b348421ce635572d1ea3236e3a5f57e114dd5fa15b806",
+      "bodyHash": "8c4493b42dfd1f174afd3994bf6ea4e105a7cc05262bb13f3cfd8691e10f9fdf",
+      "lastEdited": "2024-07-14"
+    },
+    "research/sae": {
+      "file": "content/research/sae.md",
+      "metadata": {
+        "title": "Structure by Architecture",
+        "date": "2023-02-01",
+        "repo": "felixludos/learn_rep",
+        "arxiv": "2006.07796",
+        "cover": "https://images.unsplash.com/photo-1477414348463-c0eb7f1359b6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80",
+        "thumbnail": "https://images.unsplash.com/photo-1477414348463-c0eb7f1359b6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=480&q=80",
+        "emoji": "🌳",
+        "description": "Learning a diffusely disentangled representation",
+        "level": "published",
+        "status": "ICLR 2023"
+      },
+      "sourceHash": "0ef795d652001cd90f47e840215166528ddc595c3eec9ccae389f256c42dae3a",
+      "bodyHash": "c44f9e41bf6ae9f6f7db3d520b9fa4c7dc7a670568961cc895a2de8145afdbae",
+      "lastEdited": "2024-07-14"
+    },
+    "research/motionnets": {
+      "file": "content/research/motionnets.md",
+      "metadata": {
+        "title": "Motion-Nets",
+        "date": "2019-11-04",
+        "arxiv": "1910.13942",
+        "# cover": "https://images.unsplash.com/photo-1520638023360-6def43369781?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80",
+        "cover": "https://images.unsplash.com/photo-1635604133914-e68aa11e99a5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80",
+        "thumbnail": "https://images.unsplash.com/photo-1635604133914-e68aa11e99a5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=480&q=80",
+        "emoji": "🎥",
+        "description": "6D tracking of unknown objects in unseen environments",
+        "level": "published",
+        "status": "IROS 2019 Workshop"
+      },
+      "sourceHash": "f540634b462d80bbcfbbccc1b6cc0d3ff7ae060394e9e2ff7ad90c276149033f",
+      "bodyHash": "2389992ec0237ca1cf0d212e1bbb9a03c860da172e070cab38ce5332e3db606d",
+      "lastEdited": "2024-07-14"
+    },
+    "research/se3posenets": {
+      "file": "content/research/se3posenets.md",
+      "metadata": {
+        "title": "SE3-Pose-Nets",
+        "date": "2018-05-26",
+        "arxiv": "1710.00489",
+        "url": "https://rse-lab.cs.washington.edu/se3-structured-deep-ctrl",
+        "cover": "https://images.unsplash.com/photo-1516110833967-0b5716ca1387?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80",
+        "thumbnail": "https://images.unsplash.com/photo-1516110833967-0b5716ca1387?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=480&q=80",
+        "emoji": "🤖",
+        "description": "Structured representation learning for pose estimation and visuomotor control with a 7 DOF robot arm",
+        "level": "published",
+        "status": "ICRA 2018"
+      },
+      "sourceHash": "e20080f8347fa14bba46b418700fa4e45a901dcca2d49911e22e3a7e34149181",
+      "bodyHash": "fc51071c3050d106bf1179653761bf3311268552131e34e91dafd03f84836456",
+      "lastEdited": "2024-07-14"
+    },
+    "research/spares": {
+      "file": "content/research/spares.md",
+      "metadata": {
+        "title": "Spatially Resolving the Condensing Effect",
+        "date": "2018-11-02",
+        "arxiv": "1806.02468",
+        "cover": "https://images.unsplash.com/photo-1576086476234-1103be98f096?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80",
+        "thumbnail": "https://images.unsplash.com/photo-1576086476234-1103be98f096?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=480&q=80",
+        "emoji": "☂️",
+        "description": "Featured on the cover of the Biophysical Journal",
+        "level": "published",
+        "status": "Biophysical Journal"
+      },
+      "sourceHash": "0ffd70662588d8387e9939d60108e6094f4c286b8d1471c81f06a4b19064cd4e",
+      "bodyHash": "31169aa99e52fa9be60ab745afe9ebee9b5995dac1305701cd55c10459bb050c",
+      "lastEdited": "2024-07-14"
+    },
+    "code/nnn": {
+      "file": "content/code/nnn.md",
+      "metadata": {
+        "title": "No Nonsense News",
+        "date": "2025-12-01",
+        "# repo": "felixludos/nnn",
+        "url": "https://no-nonsense.news/",
+        "cover": "https://images.unsplash.com/photo-1762278805645-cdcbd21c0e7f?q=80&w=3132&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "thumbnail": "https://images.unsplash.com/photo-1762278805645-cdcbd21c0e7f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=480&q=80",
+        "emoji": "📰",
+        "description": "Daily AI-based news briefings fully automated on AWS",
+        "level": "published",
+        "status": "Website + Podcast"
+      },
+      "sourceHash": "30b4db0c07b465dda745a12e2b701e7e3344532b663edd22f24869d367c4a294",
+      "bodyHash": "22b8019a0b11f216e0b08caef11796ee2f2390c2a58358f92bebf0e152e9357c",
+      "lastEdited": "2025-12-28"
+    },
+    "code/omnifig": {
+      "file": "content/code/omnifig.md",
+      "metadata": {
+        "title": "Omni-fig",
+        "date": "2023-01-17",
+        "repo": "felixludos/omni-fig",
+        "url": "https://joss.theoj.org/papers/10.21105/joss.05350",
+        "cover": "https://images.unsplash.com/photo-1534777410147-084a460870fc?ixlib=rb-1.2.1&q=85&fm=jpg&crop=entropy&cs=srgb&w=1440",
+        "thumbnail": "https://images.unsplash.com/photo-1534777410147-084a460870fc?ixlib=rb-1.2.1&q=85&fm=jpg&crop=entropy&cs=srgb&w=480",
+        "# emoji": "📑",
+        "emoji": "🪵",
+        "description": "Unleashing project configuration and organization",
+        "# level": "done",
+        "level": "published",
+        "status": "JOSS"
+      },
+      "sourceHash": "24c080721f63e739584fab0d083516b90110517842fae196a0856faba5dc5a3d",
+      "bodyHash": "9b1c35db75e6cb0bc187d71283065380ef93c6ec282c294d58416c1b0c8ea372",
+      "lastEdited": "2024-07-14"
+    },
+    "code/omniply": {
+      "file": "content/code/omniply.md",
+      "metadata": {
+        "title": "Omni-ply",
+        "# date": "2023-07-25",
+        "raw_date": "Fall 2023",
+        "repo": "felixludos/omni-ply",
+        "# cover": "https://images.unsplash.com/photo-1488229297570-58520851e868?ixlib=rb-4.0.3&q=80&fm=jpg&crop=entropy&cs=tinysrgb&w=1440",
+        "cover": "https://images.unsplash.com/photo-1513346940221-6f673d962e97?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80",
+        "thumbnail": "https://images.unsplash.com/photo-1513346940221-6f673d962e97?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=480&q=80",
+        "emoji": "🧮",
+        "description": "Structural computation graphs for stellar research code",
+        "level": "flux"
+      },
+      "sourceHash": "52fe0b06749c865e56acc1d01f82053a9514d9218b664addcae9dfdb6a286c44",
+      "bodyHash": "f3089e2343c93b577a7aae0df428871061ac3d2e39b9c587bf3cdb1e93d3ae43",
+      "lastEdited": "2024-07-14"
+    },
+    "code/omnicite": {
+      "file": "content/code/omnicite.md",
+      "metadata": {
+        "title": "Omni-cite",
+        "date": "2022-09-17",
+        "repo": "felixludos/omni-cite",
+        "cover": "https://images.unsplash.com/photo-1588580000645-4562a6d2c839?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80",
+        "thumbnail": "https://images.unsplash.com/photo-1588580000645-4562a6d2c839?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=480&q=80",
+        "emoji": "📚",
+        "description": "Manage your Zotero library with OneDrive and Notion",
+        "level": "done"
+      },
+      "sourceHash": "6bb8b72ea616013aad23c3dc78d3ffcfb49a092c56f092ce073b937aa48ff4a7",
+      "bodyHash": "e6a82d948751cad3ef6aee533244c3f6d6872f7950e14eb1f1aa8845d91d96ff",
+      "lastEdited": "2024-07-14"
+    },
+    "code/homepage": {
+      "file": "content/code/homepage.md",
+      "metadata": {
+        "title": "[This website]",
+        "date": "2023-09-25",
+        "repo": "felixludos/homepage",
+        "cover": "https://images.unsplash.com/photo-1573867639040-6dd25fa5f597?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80",
+        "thumbnail": "https://images.unsplash.com/photo-1573867639040-6dd25fa5f597?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=480&q=80",
+        "emoji": "🌐",
+        "description": "I coded this website from scratch (with the help of GPT4)",
+        "level": "done"
+      },
+      "sourceHash": "dafca512881026114e34c305e16f0b91b89e34a274437e8c20ec17100aff0a6d",
+      "bodyHash": "3eb5d993e8a499f122654492bf9960c6379a6e1b720fb9942eafb6a9dbdd7786",
+      "lastEdited": "2024-07-14"
+    },
+    "code/mpi_cluster": {
+      "file": "content/code/mpi_cluster.md",
+      "metadata": {
+        "title": "MPI-IS Cluster Scripts",
+        "date": "2022-05-15",
+        "repo": "felixludos/mpi-cluster",
+        "cover": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80",
+        "thumbnail": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=480&q=80",
+        "emoji": "🏭",
+        "description": "Job management & submission scripts for a HPC cluster",
+        "level": "draft"
+      },
+      "sourceHash": "0f847bbd85cb89593a1592740a36a792c3ecca305018eb6aecdb999bef970b16",
+      "bodyHash": "5d9a0f4477b69954d31da37bb6585a8f852cf77be984a93592b1acad84a70dcd",
+      "lastEdited": "2024-07-14"
+    },
+    "code/qc_intro": {
+      "file": "content/code/qc_intro.md",
+      "metadata": {
+        "title": "Quantum Computing Tutorials",
+        "date": "2019-02-21",
+        "repo": "felixludos/qc_intro",
+        "cover": "https://images.unsplash.com/photo-1527409335569-f0e5c91fa707?ixlib=rb-1.2.1&q=85&fm=jpg&crop=entropy&cs=srgb&w=1440",
+        "thumbnail": "https://images.unsplash.com/photo-1527409335569-f0e5c91fa707?ixlib=rb-1.2.1&q=85&fm=jpg&crop=entropy&cs=srgb&w=480",
+        "# cover": "https://images.unsplash.com/photo-1616141893496-fbc65370493e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80",
+        "emoji": "⚛️",
+        "description": "Jupyter notebooks to learn the core principles of quantum mechanics",
+        "level": "published"
+      },
+      "sourceHash": "a796c190a6844cbafe7dc59cde9c8b4f7db33e8931d9fb4798cc6d0320512dd8",
+      "bodyHash": "3aa1bc98f90f67f2b444e0ec50149ae4b687944443e47115fcf2c18c7dea1e63",
+      "lastEdited": "2024-07-14"
+    },
+    "code/omnibelt": {
+      "file": "content/code/omnibelt.md",
+      "metadata": {
+        "title": "Omni-belt",
+        "date": "2020-07-25",
+        "repo": "felixludos/omni-belt",
+        "cover": "https://images.unsplash.com/photo-1501516069922-a9982bd6f3bd?ixlib=rb-1.2.1&q=85&fm=jpg&crop=entropy&cs=srgb&w=1440",
+        "thumbnail": "https://images.unsplash.com/photo-1501516069922-a9982bd6f3bd?ixlib=rb-1.2.1&q=85&fm=jpg&crop=entropy&cs=srgb&w=480",
+        "emoji": "🔧",
+        "description": "Common python utilities for downstream projects",
+        "level": "draft"
+      },
+      "sourceHash": "03752d927d16e9731ccde89954258e1b74064a2dd63eaca03e3cdfe81a62e5bc",
+      "bodyHash": "bef061ba0c81c107cbd9a865d4d9bfbab1e6bbe4a2d9d9857fe0abfbc2b57c77",
+      "lastEdited": "2024-07-14"
+    },
+    "code/omnilearn": {
+      "file": "content/code/omnilearn.md",
+      "metadata": {
+        "title": "Omni-learn",
+        "date": "2019-03-27",
+        "repo": "felixludos/omni-learn",
+        "cover": "https://images.unsplash.com/photo-1517373116369-9bdb8cdc9f62?ixlib=rb-1.2.1&q=85&fm=jpg&crop=entropy&cs=srgb&ixid=eyJhcHBfaWQiOjYzOTIxfQ&w=1440",
+        "thumbnail": "https://images.unsplash.com/photo-1517373116369-9bdb8cdc9f62?ixlib=rb-1.2.1&q=85&fm=jpg&crop=entropy&cs=srgb&ixid=eyJhcHBfaWQiOjYzOTIxfQ&w=480",
+        "emoji": "🔬",
+        "description": "Powerful utilities and routines for iterative optimization and especially deep learning",
+        "level": "archived"
+      },
+      "sourceHash": "a033f5aabb361226fa6a04e09760364d165a59080ff834d85ce2b9e56e1ba8c0",
+      "bodyHash": "ba69010d419e8115c341971f6b7dce349beb04317db2c6cd2cc41fd744a3e9d7",
+      "lastEdited": "2024-07-14"
+    },
+    "code/digi_diplo": {
+      "file": "content/code/digi_diplo.md",
+      "metadata": {
+        "title": "Digital Diplomat",
+        "date": "2022-07-18",
+        "repo": "felixludos/digi-diplo",
+        "cover": "https://images.unsplash.com/photo-1589639293663-f9399bb41721?ixlib=rb-1.2.1&q=85&fm=jpg&crop=entropy&cs=srgb&ixid=eyJhcHBfaWQiOjYzOTIxfQ&w=1440",
+        "thumbnail": "https://images.unsplash.com/photo-1589639293663-f9399bb41721?ixlib=rb-1.2.1&q=85&fm=jpg&crop=entropy&cs=srgb&ixid=eyJhcHBfaWQiOjYzOTIxfQ&w=480",
+        "emoji": "🎩",
+        "description": "Scripts to manage Diplomacy games over Discord",
+        "level": "done"
+      },
+      "sourceHash": "e0c5e6f59a81b06e6cd050893b717b7ddca36e2c372e662fce6dc12405cf4790",
+      "bodyHash": "e7b6965ec90beb8f35cacc3b5853fef1692f0cd3505f77e168e364701dc91c87",
+      "lastEdited": "2024-07-14"
+    },
+    "code/ludos": {
+      "file": "content/code/ludos.md",
+      "metadata": {
+        "title": "Ludos",
+        "date": "2021-06-27",
+        "repo": "felixludos/ludos",
+        "cover": "https://images.unsplash.com/photo-1511882150382-421056c89033?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80",
+        "thumbnail": "https://images.unsplash.com/photo-1511882150382-421056c89033?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=480&q=80",
+        "emoji": "🎮",
+        "description": "AI-centric framework for turn-based game development",
+        "level": "idea"
+      },
+      "sourceHash": "f9b9d9fcbc90709263b3723b3b3b0d527c41da74ef0b8ca816a0e3d3d1107718",
+      "bodyHash": "06724dcdc9b8bd104468db6cb6aff8a14e0f13e78d2305a8060706e4e1db97bc",
+      "lastEdited": "2024-07-14"
+    },
+    "games/aristocracy": {
+      "file": "content/games/aristocracy.md",
+      "metadata": {
+        "title": "Aristocracy",
+        "raw_date": "Summer 2018",
+        "repo": "felixludos/Games/tree/main/Aristocracy",
+        "# cover": "https://images.unsplash.com/photo-1526816229784-65d5d54ac8bc?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80",
+        "cover": "https://images.unsplash.com/photo-1607688744384-37011608c2c9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80",
+        "thumbnail": "https://images.unsplash.com/photo-1607688744384-37011608c2c9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=480&q=80",
+        "emoji": "👑",
+        "description": "A rich strategy card game for 2-4 players",
+        "level": "done",
+        "status_icon": "🌟"
+      },
+      "sourceHash": "afce65c257ff13b3cb7965817874e6fce67940256532cc6f623bbdc13d949396",
+      "bodyHash": "7c9efeefaade0e1f9960fbf71fc3844c5fcffaab4f8d8342dc182523b2ac0f84",
+      "lastEdited": "2024-07-14"
+    },
+    "games/jaccuse": {
+      "file": "content/games/jaccuse.md",
+      "metadata": {
+        "title": "J`Accuse",
+        "raw_date": "Spring 2023",
+        "repo": "felixludos/Games/tree/main/JAccuse",
+        "cover": "https://plus.unsplash.com/premium_photo-1664391951124-837b9ff40b9f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80",
+        "thumbnail": "https://plus.unsplash.com/premium_photo-1664391951124-837b9ff40b9f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=480&q=80",
+        "emoji": "🔪",
+        "description": "A devilishly tricky social deduction card game",
+        "level": "draft",
+        "status": "Playable",
+        "status_icon": "🌟",
+        "markdown": "felixludos/Games/main/JAccuse/JAccuse.md"
+      },
+      "sourceHash": "8334cf1d0ace23fd18c69c8b28cab8db5f64cbaa4262975499c090d671218bed",
+      "bodyHash": "10a02eaa1b97425b76ae7045b5a7b4bc1251b00b416a8da3c580fc259fa8ae97",
+      "lastEdited": "2025-03-23"
+    },
+    "games/alhonneur": {
+      "file": "content/games/alhonneur.md",
+      "metadata": {
+        "title": "À l`Honneur",
+        "raw_date": "December 2022",
+        "repo": "felixludos/Games/tree/main/À%20lHonneur",
+        "cover": "https://images.unsplash.com/photo-1544502062-f82887f03d1c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80",
+        "thumbnail": "https://images.unsplash.com/photo-1544502062-f82887f03d1c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=480&q=80",
+        "emoji": "🩰",
+        "description": "A fun fast-paced variant of Rummy for 2-6 players",
+        "level": "done",
+        "status_icon": "🌟",
+        "markdown": "felixludos/Games/main/%C3%80%20lHonneur/a_lhonneur_rules.md"
+      },
+      "sourceHash": "3fa3c622abb2b8c53d96500b4059c5e37d9103bc4640a2fa1dfbb85a88f0db82",
+      "bodyHash": "d2c6ff3ed68d3002e121d359e925c5521ca7c3a399ffb7daf84303314a40ec2b",
+      "lastEdited": "2024-12-02"
+    },
+    "games/polymer": {
+      "file": "content/games/polymer.md",
+      "metadata": {
+        "title": "Polymer",
+        "raw_date": "September 2023",
+        "repo": "felixludos/Games/tree/main/Polymer",
+        "cover": "https://images.unsplash.com/photo-1612521564730-62fc7691cd85?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80",
+        "thumbnail": "https://images.unsplash.com/photo-1612521564730-62fc7691cd85?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=480&q=80",
+        "emoji": "🧬",
+        "description": "A quick negotiation card game great for parties",
+        "level": "done",
+        "markdown": "felixludos/Games/main/Polymer/Polymer.md"
+      },
+      "sourceHash": "ac2c04ad7ffee5123336ffd46b7d5581db1e350fd2655bf24931f8bbcd69b93d",
+      "bodyHash": "da2c143e575301782c61155d7ba7cf4aeedb420f45a62144fd0936ce3a99f0d7",
+      "lastEdited": "2024-12-02"
+    },
+    "games/mystic": {
+      "file": "content/games/mystic.md",
+      "metadata": {
+        "title": "Mystic Dialogue",
+        "raw_date": "February 2022",
+        "repo": "felixludos/Games/tree/main/Mystic%20Dialogue",
+        "url": "https://github.com/felixludos/Games/blob/main/Mystic%20Dialogue/Mystic%20Dialogue.md",
+        "cover": "https://images.unsplash.com/photo-1553490038-143ef3ab2a98?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80",
+        "thumbnail": "https://images.unsplash.com/photo-1553490038-143ef3ab2a98?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=480&q=80",
+        "emoji": "🔮",
+        "description": "A cooperative deduction card game for 2 players",
+        "level": "done",
+        "markdown": "felixludos/Games/main/Mystic%20Dialogue/Mystic%20Dialogue.md"
+      },
+      "sourceHash": "3ef15f319bf13ac8df70f951a2a80bc21bee495abfff635db00047192d53c627",
+      "bodyHash": "2c902eefad9d9c691b49ded14f0d98431cba2ec5d0b711029926e9ef716bd7f9",
+      "lastEdited": "2024-12-02"
+    },
+    "games/unwise": {
+      "file": "content/games/unwise.md",
+      "metadata": {
+        "title": "Unwise Wagers",
+        "raw_date": "February 2022",
+        "repo": "felixludos/Games/tree/main/Mystic%20Dialogue",
+        "cover": "https://plus.unsplash.com/premium_photo-1674210095617-3d76c59781ac?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80",
+        "thumbnail": "https://plus.unsplash.com/premium_photo-1674210095617-3d76c59781ac?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=480&q=80",
+        "emoji": "📈",
+        "description": "A social game full of guesstimation and betting",
+        "level": "done"
+      },
+      "sourceHash": "67717bb0f929e21ed83e42cfe4c024e064b537316173f80ba5f6898a23effdd2",
+      "bodyHash": "c6cc6f9d0b60bd5317c19d5688895f7b24abee2d86431574d1d4daa3c4aade84",
+      "lastEdited": "2024-07-14"
+    },
+    "games/dvx": {
+      "file": "content/games/dvx.md",
+      "metadata": {
+        "title": "DVX: Divide et Impera",
+        "raw_date": "April 2015",
+        "repo": "felixludos/Games/tree/main/DVX",
+        "cover": "https://images.unsplash.com/photo-1560003987-4282dfd342a9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80",
+        "thumbnail": "https://images.unsplash.com/photo-1560003987-4282dfd342a9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=480&q=80",
+        "emoji": "♟",
+        "description": "A simple abstract strategy board game",
+        "level": "published"
+      },
+      "sourceHash": "4ff92d620a991ff5bc1fb63f117bc92287c34afb5de465c04e39cf302f281ef0",
+      "bodyHash": "44c2f01861a469cade08f69694d3d8f94c186d0ed9c50a02b55f10a8eb1e53f2",
+      "lastEdited": "2024-07-14"
+    },
+    "essays/aeiou": {
+      "file": "content/essays/aeiou.md",
+      "metadata": {
+        "title": "AEIOU packages",
+        "date": "2024-01-01",
+        "cover": "https://images.unsplash.com/photo-1584573062914-a1f7848470a2?&q=85&fm=jpg&crop=entropy&cs=srgb&w=1440",
+        "thumbnail": "https://images.unsplash.com/photo-1584573062914-a1f7848470a2?&q=85&fm=jpg&crop=entropy&cs=srgb&w=480",
+        "emoji": "🌸",
+        "description": "A simple, general structure for Python packages to promote better software design",
+        "level": "draft"
+      },
+      "sourceHash": "c80dc58516bfaf8e9a66ed5e530803b88017647489431871562a08c8cc9a2ab7",
+      "bodyHash": "81457fd4f88ef156536a38c689f6cac9ac96fc8e3cbeb67670bdbd74c7983e12",
+      "lastEdited": "2024-07-14"
+    },
+    "essays/pragmatism": {
+      "file": "content/essays/pragmatism.md",
+      "metadata": {
+        "title": "Candid Pragmatism",
+        "date": "2021-06-14",
+        "cover": "https://images.unsplash.com/photo-1496065187959-7f07b8353c55?ixlib=rb-1.2.1&q=85&fm=jpg&crop=entropy&cs=srgb&w=1440",
+        "thumbnail": "https://images.unsplash.com/photo-1496065187959-7f07b8353c55?ixlib=rb-1.2.1&q=85&fm=jpg&crop=entropy&cs=srgb&w=480",
+        "emoji": "👨‍⚖️",
+        "description": "Learning from one another in the face of subjectivity",
+        "format": "article",
+        "level": "done"
+      },
+      "sourceHash": "c5a37139b7e2defa1f3a2d8236a277c8864db31b5b9f12a3a0d633337f8f1861",
+      "bodyHash": "6a2d5ad14936de578a2ad669c0376bbea9c48e327683d9fdcffb588fc8a519f3",
+      "lastEdited": "2024-07-14"
+    },
+    "essays/apocalypse": {
+      "file": "content/essays/apocalypse.md",
+      "metadata": {
+        "title": "Apocalypse Postponed!",
+        "date": "2021-03-07",
+        "cover": "https://images.unsplash.com/photo-1564761893244-93905e95e9a3?ixlib=rb-1.2.1&q=85&fm=jpg&crop=entropy&cs=srgb&w=1440",
+        "thumbnail": "https://images.unsplash.com/photo-1564761893244-93905e95e9a3?ixlib=rb-1.2.1&q=85&fm=jpg&crop=entropy&cs=srgb&w=480",
+        "emoji": "👽",
+        "description": "A brief essay on the end of the world",
+        "format": "article",
+        "level": "done"
+      },
+      "sourceHash": "6434854285c8f4d9bf8502b7770b765eb39d47f267544c7beddca2e720e38ebe",
+      "bodyHash": "54cea64d66171878775ddde64381e0814096ece423f34956413b1e8aa2c2caa7",
+      "lastEdited": "2024-07-14"
+    },
+    "essays/agency": {
+      "file": "content/essays/agency.md",
+      "metadata": {
+        "title": "Maximizing Agency",
+        "date": "2020-10-04",
+        "cover": "https://images.unsplash.com/photo-1533032968297-a47e51cbdc93?ixlib=rb-1.2.1&q=85&fm=jpg&crop=entropy&cs=srgb&w=1440",
+        "thumbnail": "https://images.unsplash.com/photo-1533032968297-a47e51cbdc93?ixlib=rb-1.2.1&q=85&fm=jpg&crop=entropy&cs=srgb&w=480",
+        "emoji": "✊",
+        "description": "The world is pretty interesting when we all play a part",
+        "format": "article",
+        "level": "done"
+      },
+      "sourceHash": "8991323cea2eac09c880a20f73cbcb9a6587d608efd32df5c9862af95d111b31",
+      "bodyHash": "f54c15e222fca13f27b321bc85d7043b26d6ecdf8a2191fdd983c745130e53f7",
+      "lastEdited": "2024-07-14"
+    },
+    "essays/debates": {
+      "file": "content/essays/debates.md",
+      "metadata": {
+        "title": "Debates",
+        "date": "2020-07-17",
+        "cover": "https://images.unsplash.com/photo-1582487746781-4d8016285598?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80",
+        "thumbnail": "https://images.unsplash.com/photo-1582487746781-4d8016285598?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=480&q=80",
+        "emoji": "🤐",
+        "description": "Improving your ideas > rhetoric",
+        "format": "article",
+        "level": "done"
+      },
+      "sourceHash": "64c4114a0b3ea024eb7c6d0ccc655bdbadf76b9841135cd9b0661f3191d3b04e",
+      "bodyHash": "7c196795b39108221ce78d8f2558d0f0e9beb8fb9f1b8bed7cd06b8853e32f13",
+      "lastEdited": "2024-07-14"
+    },
+    "essays/fake_news": {
+      "file": "content/essays/fake_news.md",
+      "metadata": {
+        "title": "Fake News",
+        "date": "2020-03-07",
+        "cover": "https://images.unsplash.com/photo-1530213709681-b7e537c923cc?ixlib=rb-1.2.1&q=85&fm=jpg&crop=entropy&cs=srgb&w=1440",
+        "thumbnail": "https://images.unsplash.com/photo-1530213709681-b7e537c923cc?ixlib=rb-1.2.1&q=85&fm=jpg&crop=entropy&cs=srgb&w=480",
+        "emoji": "🔎",
+        "description": "Keep Calm and Meme On",
+        "format": "article",
+        "level": "archived"
+      },
+      "sourceHash": "de70c34b87450375822518adfe46d949b729d205c707efc1b11ab25d159b2208",
+      "bodyHash": "f5115e9e99ea2cc5f5da7dd5672197224c3468a62ddf55d65f865648ff7c518a",
+      "lastEdited": "2024-07-14"
+    }
+  },
+  "excluded": [
+    "content/code/nnn-old.md",
+    "content/essays/fake_news-tulip.md",
+    "content/games/lords.md",
+    "content/research/intervconsis.md",
+    "content/research/rys.md"
+  ]
+}
