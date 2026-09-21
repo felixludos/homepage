@@ -1,6 +1,6 @@
 ---
 title: "Workshop: Causality and Large Models"
-date: 2024-12-14
+date: "2024-12-14"
 url: https://calm-workshop-2024.github.io/
 cover: https://plus.unsplash.com/premium_photo-1670029017881-c4e73ec0827c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80
 thumbnail: https://plus.unsplash.com/premium_photo-1670029017881-c4e73ec0827c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=480&q=80

@@ -1,6 +1,6 @@
 # Website audit and Next.js refactor roadmap
 
-Audit date: 2026-09-21. Repository baseline: `8813ebc` (2025-12-28). Status: proposed; implementation has not started.
+Audit date: 2026-09-21. Repository baseline: `8813ebc` (2025-12-28). Status: implementation started; paused at the user's requested stopping point after the baseline, build foundation, and content-ingestion steps. See [migration status](docs/migration-status.md) for completed work and remaining gates. The phase checklists below remain release gates, not claims that the full migration is complete.
 
 ## 1. Recommendation and scope
 

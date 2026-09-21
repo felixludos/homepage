@@ -1,7 +1,7 @@
 ---
 title: Motion-Nets
-date: 2019-11-04
-arxiv: 1910.13942
+date: "2019-11-04"
+arxiv: "1910.13942"
 # cover: https://images.unsplash.com/photo-1520638023360-6def43369781?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80
 cover: https://images.unsplash.com/photo-1635604133914-e68aa11e99a5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80
 thumbnail: https://images.unsplash.com/photo-1635604133914-e68aa11e99a5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=480&q=80

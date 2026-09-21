@@ -1,0 +1,142 @@
+{
+  "content/code/digi_diplo.md": {
+    "hash": "fcf442f4c0d50ec4f6cef7a678cd91140905a1376a8fce43d7cd8a9928c27cfc",
+    "date": "2024-07-14"
+  },
+  "content/code/homepage.md": {
+    "hash": "aeaf6b78f5289b7f8aea214c8a8f677cf648cdfb013b196616fc31a15fc8e424",
+    "date": "2024-07-14"
+  },
+  "content/code/ludos.md": {
+    "hash": "b4301f5dddf3e3f4c0b8e8eeee0ebfd992a1e92abd8a476f7e344a902e23747d",
+    "date": "2024-07-14"
+  },
+  "content/code/mpi_cluster.md": {
+    "hash": "510acf47e4c21a18a3e3859e70bcef449293a7f03f68cbf434765214e2d0b7b9",
+    "date": "2024-07-14"
+  },
+  "content/code/nnn.md": {
+    "hash": "5ac6a57f0e974be57f06dafafcf5d68197699fecceba33ee5378436e34b33dbe",
+    "date": "2025-12-28"
+  },
+  "content/code/omnibelt.md": {
+    "hash": "b597f87150a1cf0af9551cbf4e489825f043261319cba9f1c5c216c7d488b2ea",
+    "date": "2024-07-14"
+  },
+  "content/code/omnicite.md": {
+    "hash": "16d4973f8578cbb65ca09260c01f30edcba1249ff044b3141e3276dfdef88a22",
+    "date": "2024-07-14"
+  },
+  "content/code/omnifig.md": {
+    "hash": "c9c342e20730e848c388bb72b39b7e97d215db4d15302012ef43ef7a6132313f",
+    "date": "2024-07-14"
+  },
+  "content/code/omnilearn.md": {
+    "hash": "6bf1f5f9e6de880d729777664affaaaafbf436b0e06b1fa734c43458a5c86ea3",
+    "date": "2024-07-14"
+  },
+  "content/code/omniply.md": {
+    "hash": "33c9377c31185ac5e4a9ac724d2514bc23f4efb4ca3107fe4a06d062d8665f77",
+    "date": "2024-07-14"
+  },
+  "content/code/qc_intro.md": {
+    "hash": "44b6abbacb454b492eb43b8832ac145dd2468076e9bfb4c304c6499df6956ef5",
+    "date": "2024-07-14"
+  },
+  "content/essays/aeiou.md": {
+    "hash": "4cb124fd19f6d3b36af475fdb8f0567c94dc885882c55baaa64daf6fc414a933",
+    "date": "2024-07-14"
+  },
+  "content/essays/agency.md": {
+    "hash": "9043406756c8f457e9ee90bf0b8db69ea3bcef813fe07106bdfadf912b5bf7e4",
+    "date": "2024-07-14"
+  },
+  "content/essays/apocalypse.md": {
+    "hash": "c9f157736d39f6138d25e70e6d8db39c1fdefa3ca47f9bb7ba2ff39b2fe7c0ac",
+    "date": "2024-07-14"
+  },
+  "content/essays/debates.md": {
+    "hash": "aec3739509fcea5463022c706e72a458fde5c5108a36d2b948f211e70c1fe7d8",
+    "date": "2024-07-14"
+  },
+  "content/essays/fake_news.md": {
+    "hash": "9b889425efe453baa8b2960d51215b08b9d312deede42712d6ce8fde8d2efd35",
+    "date": "2024-07-14"
+  },
+  "content/essays/pragmatism.md": {
+    "hash": "96ddff7a4dda8dd31f19e5c28e904c022ca3f99f2a11e7c96befc51752cde16c",
+    "date": "2024-07-14"
+  },
+  "content/games/alhonneur.md": {
+    "hash": "eb0605908473e5ea8181d80ffaa03c008ffcc1a016f07eaefa5e139e8adc258f",
+    "date": "2024-12-02"
+  },
+  "content/games/aristocracy.md": {
+    "hash": "1fa3e5be4df90e839ac6aa8ea1f3140177a209624c30dd8839fc92cb1745eb58",
+    "date": "2024-07-14"
+  },
+  "content/games/dvx.md": {
+    "hash": "26d03d4e9a684f429c43e53d8d4e376de01def4be24df5804553bd146ed25d58",
+    "date": "2024-07-14"
+  },
+  "content/games/jaccuse.md": {
+    "hash": "b2956a3be1eefe41d86880f1860dc1fc5b9b9db68c23581b96205431456c8a63",
+    "date": "2025-03-23"
+  },
+  "content/games/mystic.md": {
+    "hash": "097567368fea6b5a73834c66d9637620c0d69130bc5b545f5be9f3f29b9b543b",
+    "date": "2024-12-02"
+  },
+  "content/games/polymer.md": {
+    "hash": "e7106b1c191c8fb0cc96dd902a2e196bb58fce0277dde9b26b0d6b805d2dfc15",
+    "date": "2024-12-02"
+  },
+  "content/games/unwise.md": {
+    "hash": "c37703d9dcd04516ebba3e0e5c496806e9c03d7c7b96a0f2cf9c84cf9c222e07",
+    "date": "2024-07-14"
+  },
+  "content/research/babel.md": {
+    "hash": "93550c3e7592a3a773cf0a91c09c8b5449876996079d395c5b8fb8f62618ae38",
+    "date": "2024-07-14"
+  },
+  "content/research/calm.md": {
+    "hash": "96c8bbdfa96c854c73206c4e52468cfb340ac49da4147f33cef2932dea851939",
+    "date": "2025-09-14"
+  },
+  "content/research/cats.md": {
+    "hash": "307d610939e39b320f734e873803824dabc3863b2d138530258d20ed9be10748",
+    "date": "2025-10-02"
+  },
+  "content/research/cladder.md": {
+    "hash": "5f0ebf693050d9c4920e24a02ba03dd01364be12d787ddb46b213e6924844500",
+    "date": "2024-07-14"
+  },
+  "content/research/icon.md": {
+    "hash": "a3efbc01c1e7be2e507940639fa2c84d755790e782adbddb67c20cc902cb0cbf",
+    "date": "2025-05-21"
+  },
+  "content/research/latent_responses.md": {
+    "hash": "63149857b3e27ff7498ca3cfc067136a8804cc40ff213a76b42253042af46dfe",
+    "date": "2024-07-14"
+  },
+  "content/research/motionnets.md": {
+    "hash": "4aa48322d5c88f2fde07c1c11c7162fb287056bd734e07f730a62d9d5b0f9505",
+    "date": "2024-07-14"
+  },
+  "content/research/recoreact.md": {
+    "hash": "b47439bd50c353c42a886e8d7f1eb222c5a557525ab08b39f0f27a82d14b858f",
+    "date": "2025-09-14"
+  },
+  "content/research/sae.md": {
+    "hash": "25f6725fc4fd6976769ff04c9d0620d4aee1cc43a8d14aeb34b5d6ffd6c9b5b5",
+    "date": "2024-07-14"
+  },
+  "content/research/se3posenets.md": {
+    "hash": "a60e3b773cb7b23f853ffc3c3646bf2690df5987e33b0ecf6060b76e551f27fd",
+    "date": "2024-07-14"
+  },
+  "content/research/spares.md": {
+    "hash": "cd6c920ddd7b0c9e68a2e5b9d4c051dfc4fc346a545240b03fbff013b3785959",
+    "date": "2024-07-14"
+  }
+}

@@ -1,6 +1,6 @@
 ---
 title: Quantum Computing Tutorials
-date: 2019-02-21
+date: "2019-02-21"
 repo: felixludos/qc_intro
 cover: https://images.unsplash.com/photo-1527409335569-f0e5c91fa707?ixlib=rb-1.2.1&q=85&fm=jpg&crop=entropy&cs=srgb&w=1440
 thumbnail: https://images.unsplash.com/photo-1527409335569-f0e5c91fa707?ixlib=rb-1.2.1&q=85&fm=jpg&crop=entropy&cs=srgb&w=480

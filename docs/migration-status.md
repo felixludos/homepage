@@ -25,3 +25,13 @@ Progress and remaining release gates are updated with each implementation step.
 ### Foundation implemented
 
 The App Router skeleton uses Next.js 16.3.5, React 19.3.0, TypeScript, and static export with trailing slashes. `npm run build` exports the home skeleton and 404. Public asset preparation preserves legacy asset paths without publishing Markdown or font archives. PR CI builds/checks the candidate without deploying it. A local static server exercises real directory routes and 404 behavior. Content/template parity is deliberately still pending the next steps.
+
+### Content ingestion implemented; work paused at user request
+
+The server-only loader validates real YAML and published metadata, orders all 35 entries, generates the 40-route/legacy-alias inventory, and preserves historical edit dates. Metadata quoting now makes dates, arXiv IDs, and the bracketed website title unambiguous without changing article prose. The J'Accuse repository apostrophe is preserved instead of discarded by the old parser.
+
+Four checksummed game-rule snapshots are pinned to upstream revision `06235348a2e13b0654637aeb705c6b3b8802d2d2`. Synchronization is explicit, bounded, and replaces the lock only after all fragments validate. Normal loading is offline. Regression tests cover the complete publication/order/body/date baseline, metadata parsing, date validation, and import boundaries.
+
+**Next self-contained step:** implement the Markdown compiler and sanitizer, resolve local/upstream links, add math and component mappings, and test the special content fixtures. Then connect the loader/compiler to real page templates. Rendering libraries were removed from the current dependency set because they are not yet used; the trial MathJax dependency brought a vulnerable XML-parser transitive dependency, so select a patched dependency combination before reintroducing it.
+
+Phases 0 and 2 remain partial; Phase 1's build foundation is implemented. Phases 3–7 are not complete. The original production workflow remains active; no push or deployment has been performed. Resume from this status rather than treating the Next.js skeleton as ready to replace the live site.

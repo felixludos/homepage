@@ -1,7 +1,7 @@
 ---
 title: SE3-Pose-Nets
-date: 2018-05-26
-arxiv: 1710.00489
+date: "2018-05-26"
+arxiv: "1710.00489"
 url: https://rse-lab.cs.washington.edu/se3-structured-deep-ctrl
 cover: https://images.unsplash.com/photo-1516110833967-0b5716ca1387?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80
 thumbnail: https://images.unsplash.com/photo-1516110833967-0b5716ca1387?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=480&q=80

@@ -1,7 +1,7 @@
 ---
 title: Spatially Resolving the Condensing Effect
-date: 2018-11-02
-arxiv: 1806.02468
+date: "2018-11-02"
+arxiv: "1806.02468"
 cover: https://images.unsplash.com/photo-1576086476234-1103be98f096?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1440&q=80
 thumbnail: https://images.unsplash.com/photo-1576086476234-1103be98f096?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=480&q=80
 emoji: ☂️
