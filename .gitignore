@@ -20,3 +20,7 @@ playwright-report/
 test-results/
 *.tsbuildinfo
 legacy-site.zip
+public/assets/
+public/fonts/
+public/CNAME
+public/.nojekyll

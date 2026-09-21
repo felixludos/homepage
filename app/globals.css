@@ -1,0 +1,11 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  max-width: 726px;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+}
+main {
+  padding: 20px;
+}

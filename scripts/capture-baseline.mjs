@@ -10,15 +10,27 @@ const read = (file) => git('show', `${revision}:${file}`).replace(/\r\n/g, '\n')
 const sha256 = (text) => createHash('sha256').update(text.replace(/\r\n/g, '\n')).digest('hex');
 const script = read('scripts.js');
 const context = {};
-runInNewContext(script.slice(script.indexOf('function extractFrontMatter'), script.indexOf('function isInViewport')), context);
+runInNewContext(
+  script.slice(
+    script.indexOf('function extractFrontMatter'),
+    script.indexOf('function isInViewport'),
+  ),
+  context,
+);
 const galleries = {};
 let section;
 let slug;
 for (const line of read('content/_toc.yaml').split('\n')) {
   const group = line.match(/^([a-z]+):$/);
-  if (group) { section = group[1]; galleries[section] = []; }
+  if (group) {
+    section = group[1];
+    galleries[section] = [];
+  }
   const post = line.match(/^    ([\w-]+):$/);
-  if (post) { slug = post[1]; galleries[section].push({ slug }); }
+  if (post) {
+    slug = post[1];
+    galleries[section].push({ slug });
+  }
   const order = line.match(/^      order: (\d+)$/);
   if (order) galleries[section].find((post) => post.slug === slug).order = Number(order[1]);
 }
@@ -46,8 +58,19 @@ for (const [section, entries] of Object.entries(galleries)) {
     };
   }
 }
-const allFiles = git('ls-tree', '-r', '--name-only', revision, 'content').split('\n').filter((f) => f.endsWith('.md'));
-const baseline = { revision, routes, aliases, galleries, posts, excluded: allFiles.filter((f) => !published.includes(f)) };
+const allFiles = git('ls-tree', '-r', '--name-only', revision, 'content')
+  .split('\n')
+  .filter((f) => f.endsWith('.md'));
+const baseline = {
+  revision,
+  routes,
+  aliases,
+  galleries,
+  posts,
+  excluded: allFiles.filter((f) => !published.includes(f)),
+};
 mkdirSync('tests/fixtures', { recursive: true });
 writeFileSync('tests/fixtures/legacy-site.json', JSON.stringify(baseline, null, 2) + '\n');
-console.log(`Captured ${routes.length} routes, ${Object.keys(posts).length} posts, ${baseline.excluded.length} excluded files at ${revision}.`);
+console.log(
+  `Captured ${routes.length} routes, ${Object.keys(posts).length} posts, ${baseline.excluded.length} excluded files at ${revision}.`,
+);

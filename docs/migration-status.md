@@ -21,3 +21,7 @@ Still required before release: saved screenshot comparisons across the full view
 5. Qualify responsive behavior and static output before deployment cutover.
 
 Progress and remaining release gates are updated with each implementation step.
+
+### Foundation implemented
+
+The App Router skeleton uses Next.js 16.3.5, React 19.3.0, TypeScript, and static export with trailing slashes. `npm run build` exports the home skeleton and 404. Public asset preparation preserves legacy asset paths without publishing Markdown or font archives. PR CI builds/checks the candidate without deploying it. A local static server exercises real directory routes and 404 behavior. Content/template parity is deliberately still pending the next steps.
